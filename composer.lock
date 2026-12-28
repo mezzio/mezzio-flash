@@ -1362,16 +1362,16 @@
         },
         {
             "name": "carthage-software/mago",
-            "version": "1.72.1",
+            "version": "1.72.2",
             "source": {
                 "type": "git",
                 "url": "https://github.com/carthage-software/mago.git",
-                "reference": "0c1fd03319fdff8593dd0ac97b3f0edf2c260dbe"
+                "reference": "7e4f4ae378a0b708de4a1952c354e451a5c72698"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/carthage-software/mago/zipball/0c1fd03319fdff8593dd0ac97b3f0edf2c260dbe",
-                "reference": "0c1fd03319fdff8593dd0ac97b3f0edf2c260dbe",
+                "url": "https://api.github.com/repos/carthage-software/mago/zipball/7e4f4ae378a0b708de4a1952c354e451a5c72698",
+                "reference": "7e4f4ae378a0b708de4a1952c354e451a5c72698",
                 "shasum": ""
             },
             "require": {
@@ -1414,7 +1414,7 @@
             ],
             "support": {
                 "issues": "https://github.com/carthage-software/mago/issues",
-                "source": "https://github.com/carthage-software/mago/tree/1.72.1"
+                "source": "https://github.com/carthage-software/mago/tree/1.72.2"
             },
             "funding": [
                 {
@@ -1422,8 +1422,8 @@
                     "type": "github"
                 }
             ],
-            "time": "2026-12-27T17:50:46+00:00",
-            "published-time": "2026-12-27T17:51:47+00:00"
+            "time": "2026-12-28T00:55:14+00:00",
+            "published-time": "2026-12-28T00:55:44+00:00"
         },
         {
             "name": "composer/pcre",
@@ -5910,16 +5910,16 @@
         },
         {
             "name": "vimeo/psalm",
-            "version": "6.23.2",
+            "version": "6.24.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/vimeo/psalm.git",
-                "reference": "3cf06aee608c504994dddf68928a756876987da5"
+                "reference": "f914be2ac0667ebaf1c3a4b1eee958627da16d0c"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/vimeo/psalm/zipball/3cf06aee608c504994dddf68928a756876987da5",
-                "reference": "3cf06aee608c504994dddf68928a756876987da5",
+                "url": "https://api.github.com/repos/vimeo/psalm/zipball/f914be2ac0667ebaf1c3a4b1eee958627da16d0c",
+                "reference": "f914be2ac0667ebaf1c3a4b1eee958627da16d0c",
                 "shasum": ""
             },
             "require": {
@@ -6024,8 +6024,8 @@
                 "issues": "https://github.com/vimeo/psalm/issues",
                 "source": "https://github.com/vimeo/psalm"
             },
-            "time": "2026-12-26T23:04:48+00:00",
-            "published-time": "2026-12-27T00:44:04+00:00"
+            "time": "2026-12-27T19:30:15+00:00",
+            "published-time": "2026-12-28T01:06:26+00:00"
         },
         {
             "name": "webimpress/coding-standard",
